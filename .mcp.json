@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "logsift": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/bin/logsift.mjs", "mcp"] }
+  }
+}

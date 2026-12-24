@@ -1,0 +1,15 @@
+{
+  "name": "@velutinous/logsift",
+  "version": "0.1.0",
+  "description": "An MCP server that boils huge log files down to patterns: the top error templates, the bursts and what's new. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luca",
+  "homepage": "https://github.com/velutinous/logsift",
+  "repository": { "type": "git", "url": "https://github.com/velutinous/logsift.git" },
+  "bin": { "logsift": "bin/logsift.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs", "sample": "node scripts/make-sample.mjs examples/app.log 4000 7 && node scripts/make-sample.mjs examples/yesterday.log 4000 11 --quiet-day" },
+  "keywords": ["mcp", "mcp-server", "logs", "log-analysis", "claude", "drain"],
+  "files": ["lib", "bin", ".claude-plugin", ".mcp.json"]
+}
